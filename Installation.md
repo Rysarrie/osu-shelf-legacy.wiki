@@ -1,9 +1,9 @@
 # Installation
 
-osu-shelf comes as a **desktop app** (a window with buttons) and a **terminal app**. Both use the same settings, so you can have either or both. Downloads are on the [latest release](https://github.com/DesireThings/osu-shelf/releases/latest).
+osu-shelf comes as a **desktop app** (a window with buttons) and a **terminal app**. Both use the same settings, so you can have either or both. Downloads are on the [latest release](https://github.com/Rysarrie/osu-shelf-legacy/releases/latest).
 
 > [!NOTE]
-> osu-shelf is in early access (version 0.x). The Windows and macOS desktop installers are built and checked automatically but haven't been run on a real Windows PC or Mac yet. If one doesn't work, please [open an issue](https://github.com/DesireThings/osu-shelf/issues/new).
+> osu-shelf is in early access (version 0.x). The Windows and macOS desktop installers are built and checked automatically but haven't been run on a real Windows PC or Mac yet. If one doesn't work, please [open an issue](https://github.com/Rysarrie/osu-shelf-legacy/issues/new).
 
 ## Desktop app
 
@@ -55,7 +55,7 @@ The desktop app doesn't update itself yet. Download the new version and install 
 **Linux x64 / macOS Apple Silicon**:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/DesireThings/osu-shelf/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Rysarrie/osu-shelf-legacy/main/install.sh | bash
 ```
 
 It installs `osu-shelf` to `~/.local/bin` (or `$XDG_BIN_HOME`).
@@ -63,7 +63,7 @@ It installs `osu-shelf` to `~/.local/bin` (or `$XDG_BIN_HOME`).
 **Windows x64 (PowerShell)**:
 
 ```powershell
-iwr https://raw.githubusercontent.com/DesireThings/osu-shelf/main/install.bat -OutFile "$env:TEMP\osu-install.bat"; & "$env:TEMP\osu-install.bat"; Remove-Item "$env:TEMP\osu-install.bat"
+iwr https://raw.githubusercontent.com/Rysarrie/osu-shelf-legacy/main/install.bat -OutFile "$env:TEMP\osu-install.bat"; & "$env:TEMP\osu-install.bat"; Remove-Item "$env:TEMP\osu-install.bat"
 ```
 
 The Windows installer needs no admin rights. It does the following:
@@ -77,9 +77,9 @@ Both installers check the download against the SHA-256 GitHub records for it.
 
 ### Prebuilt binary
 
-Download `osu-shelf-linux-x64`, `osu-shelf-windows-x64.exe` or `osu-shelf-macos-arm64` from the [latest release](https://github.com/DesireThings/osu-shelf/releases/latest) and run it in a terminal (on Linux and macOS, `chmod +x` it first).
+Download `osu-shelf-linux-x64`, `osu-shelf-windows-x64.exe` or `osu-shelf-macos-arm64` from the [latest release](https://github.com/Rysarrie/osu-shelf-legacy/releases/latest) and run it in a terminal (on Linux and macOS, `chmod +x` it first).
 
-osu-shelf runs in a terminal. On Windows a double click usually opens it too, though that's not guaranteed; Windows Terminal or PowerShell 7+ are recommended. If it doesn't start, open an [issue](https://github.com/DesireThings/osu-shelf/issues/new).
+osu-shelf runs in a terminal. On Windows a double click usually opens it too, though that's not guaranteed; Windows Terminal or PowerShell 7+ are recommended. If it doesn't start, open an [issue](https://github.com/Rysarrie/osu-shelf-legacy/issues/new).
 
 ### Self-updating
 
@@ -118,7 +118,7 @@ You need:
 Then:
 
 ```bash
-cargo install --git https://github.com/DesireThings/osu-shelf
+cargo install --git https://github.com/Rysarrie/osu-shelf-legacy
 ```
 
 This installs the terminal app as `osu-shelf`. The first build takes a while because it compiles realm.
@@ -128,7 +128,7 @@ This installs the terminal app as `osu-shelf`. The first build takes a while bec
 You also need Node.js and pnpm, plus on Linux the WebKitGTK 4.1 development package (`webkit2gtk-4.1` on Arch, `libwebkit2gtk-4.1-dev` on Debian/Ubuntu; see [Tauri's prerequisites](https://v2.tauri.app/start/prerequisites/) for the full list):
 
 ```bash
-git clone --recurse-submodules https://github.com/DesireThings/osu-shelf
+git clone --recurse-submodules https://github.com/Rysarrie/osu-shelf-legacy
 cd osu-shelf/gui
 pnpm install
 pnpm tauri dev
